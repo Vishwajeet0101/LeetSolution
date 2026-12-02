@@ -1,0 +1,302 @@
+{
+ "app": "Solvra",
+ "version": "1.6.6",
+ "created": "2026-12-02T19:00:43.171Z",
+ "data": {
+  "lc:find-a-peak-element-ii": {
+   "elapsed": 2.824,
+   "keyPoints": "",
+   "lcStatus": "ac",
+   "meta": {
+    "difficulty": "Medium",
+    "id": "1901",
+    "paid": false,
+    "title": "Find a Peak Element II",
+    "topics": [
+     {
+      "name": "Array",
+      "slug": "array"
+     },
+     {
+      "name": "Binary Search",
+      "slug": "binary-search"
+     },
+     {
+      "name": "Matrix",
+      "slug": "matrix"
+     }
+    ]
+   },
+   "notes": "",
+   "revision": {
+    "next": "2026-11-29",
+    "step": 0
+   },
+   "runningSince": null,
+   "saved": {
+    "date": "2026-11-28",
+    "submission": "2204769033",
+    "where": [
+     "Pushed to GitHub: Vishwajeet0101/LeetSolution/1901-find-a-peak-element-ii (added)"
+    ]
+   },
+   "slug": "find-a-peak-element-ii",
+   "solved": {
+    "date": "2026-11-28",
+    "seconds": 3
+   },
+   "submissions": [
+    {
+     "date": "2026-11-28",
+     "id": "2204768431",
+     "lang": "cpp",
+     "source": "leetcode"
+    },
+    {
+     "date": "2026-11-28",
+     "id": "2204769033",
+     "lang": "cpp",
+     "runtime": "0 ms"
+    }
+   ],
+   "title": "Find a Peak Element II"
+  },
+  "lc:guess-number-higher-or-lower": {
+   "elapsed": 84927.483,
+   "keyPoints": "",
+   "lcStatus": "todo",
+   "meta": {
+    "difficulty": "Easy",
+    "id": "374",
+    "paid": false,
+    "title": "Guess Number Higher or Lower",
+    "topics": [
+     {
+      "name": "Binary Search",
+      "slug": "binary-search"
+     },
+     {
+      "name": "Interactive",
+      "slug": "interactive"
+     }
+    ]
+   },
+   "notes": "",
+   "revision": null,
+   "runningSince": null,
+   "slug": "guess-number-higher-or-lower",
+   "solved": null,
+   "title": "Guess Number Higher or Lower"
+  },
+  "lc:intersection-of-two-arrays": {
+   "elapsed": 1176.747,
+   "keyPoints": "",
+   "lcStatus": "ac",
+   "meta": {
+    "difficulty": "Easy",
+    "id": "349",
+    "paid": false,
+    "title": "Intersection of Two Arrays",
+    "topics": [
+     {
+      "name": "Array",
+      "slug": "array"
+     },
+     {
+      "name": "Hash Table",
+      "slug": "hash-table"
+     },
+     {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+     },
+     {
+      "name": "Binary Search",
+      "slug": "binary-search"
+     },
+     {
+      "name": "Sorting",
+      "slug": "sorting"
+     }
+    ]
+   },
+   "notes": "",
+   "revision": {
+    "next": "2026-11-30",
+    "step": 0
+   },
+   "runningSince": null,
+   "saved": {
+    "date": "2026-11-29",
+    "submission": "2205377912",
+    "where": [
+     "Pushed to GitHub: Vishwajeet0101/LeetSolution/0349-intersection-of-two-arrays (added)"
+    ]
+   },
+   "slug": "intersection-of-two-arrays",
+   "solved": {
+    "date": "2026-11-29",
+    "seconds": 1177
+   },
+   "submissions": [
+    {
+     "date": "2026-11-29",
+     "id": "2205377912",
+     "lang": "cpp",
+     "runtime": "2 ms"
+    }
+   ],
+   "title": "Intersection of Two Arrays"
+  },
+  "lc:maximum-number-of-items-from-sale-ii": {
+   "elapsed": 327.334,
+   "keyPoints": "",
+   "lcStatus": "signedOut",
+   "meta": {
+    "difficulty": "Medium",
+    "id": "3947",
+    "paid": false,
+    "title": "Maximum Number of Items From Sale II",
+    "topics": [
+     {
+      "name": "Array",
+      "slug": "array"
+     },
+     {
+      "name": "Greedy",
+      "slug": "greedy"
+     },
+     {
+      "name": "Sorting",
+      "slug": "sorting"
+     },
+     {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+     }
+    ]
+   },
+   "notes": "nfbvkreuf",
+   "revision": null,
+   "runningSince": null,
+   "slug": "maximum-number-of-items-from-sale-ii",
+   "solved": null,
+   "title": "Maximum Number of Items From Sale II"
+  },
+  "lc:remove-outermost-parentheses": {
+   "elapsed": 114.71600000000001,
+   "keyPoints": "",
+   "lcStatus": "todo",
+   "meta": {
+    "difficulty": "Easy",
+    "id": "1021",
+    "paid": false,
+    "title": "Remove Outermost Parentheses",
+    "topics": [
+     {
+      "name": "String",
+      "slug": "string"
+     },
+     {
+      "name": "Stack",
+      "slug": "stack"
+     },
+     {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+     }
+    ]
+   },
+   "notes": "",
+   "revision": null,
+   "runningSince": null,
+   "slug": "remove-outermost-parentheses",
+   "solved": null,
+   "title": "Remove Outermost Parentheses"
+  },
+  "lc:smallest-string-with-swaps": {
+   "elapsed": 1.059,
+   "keyPoints": "",
+   "lcStatus": "todo",
+   "notes": "",
+   "revision": null,
+   "runningSince": null,
+   "slug": "smallest-string-with-swaps",
+   "solved": null,
+   "title": "Smallest String With Swaps"
+  },
+  "lc:two-sum": {
+   "elapsed": 1.338,
+   "keyPoints": "",
+   "lcStatus": "ac",
+   "meta": {
+    "difficulty": "Easy",
+    "id": "1",
+    "paid": false,
+    "title": "Two Sum",
+    "topics": [
+     {
+      "name": "Array",
+      "slug": "array"
+     },
+     {
+      "name": "Hash Table",
+      "slug": "hash-table"
+     }
+    ]
+   },
+   "notes": "",
+   "revision": {
+    "next": "2026-03-01",
+    "step": 0
+   },
+   "runningSince": null,
+   "slug": "two-sum",
+   "solved": {
+    "date": "2026-02-28",
+    "seconds": 0
+   },
+   "submissions": [
+    {
+     "date": "2026-02-28",
+     "id": "1933564651",
+     "lang": "cpp",
+     "source": "leetcode"
+    },
+    {
+     "date": "2026-08-01",
+     "id": "2090434173",
+     "lang": "cpp",
+     "source": "leetcode"
+    },
+    {
+     "date": "2026-08-24",
+     "id": "2118084988",
+     "lang": "cpp",
+     "source": "leetcode"
+    },
+    {
+     "date": "2026-09-17",
+     "id": "2144062479",
+     "lang": "cpp",
+     "source": "leetcode"
+    }
+   ],
+   "title": "Two Sum"
+  },
+  "lcIndex": [
+   "two-sum",
+   "smallest-string-with-swaps",
+   "guess-number-higher-or-lower",
+   "intersection-of-two-arrays",
+   "remove-outermost-parentheses",
+   "maximum-number-of-items-from-sale-ii",
+   "find-a-peak-element-ii"
+  ],
+  "lcSolvedDays": {
+   "2026-02-28": 1,
+   "2026-11-28": 1,
+   "2026-11-29": 1
+  }
+ }
+}
