@@ -1,7 +1,7 @@
 {
  "app": "Solvra",
  "version": "1.6.6",
- "created": "2026-12-04T18:00:37.661Z",
+ "created": "2026-12-04T18:30:37.683Z",
  "data": {
   "lc:find-a-peak-element-ii": {
    "elapsed": 2.824,
@@ -184,9 +184,9 @@
    "title": "Maximum Number of Items From Sale II"
   },
   "lc:remove-outermost-parentheses": {
-   "elapsed": 114.71600000000001,
+   "elapsed": 2139.117,
    "keyPoints": "",
-   "lcStatus": "todo",
+   "lcStatus": "signedOut",
    "meta": {
     "difficulty": "Easy",
     "id": "1021",
@@ -209,7 +209,7 @@
    },
    "notes": "",
    "revision": null,
-   "runningSince": 1796406536405,
+   "runningSince": 1796408563609,
    "slug": "remove-outermost-parentheses",
    "solved": null,
    "title": "Remove Outermost Parentheses"
