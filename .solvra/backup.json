@@ -1,7 +1,7 @@
 {
  "app": "Solvra",
- "version": "1.6.6",
- "created": "2026-12-04T18:30:37.683Z",
+ "version": "1.6.7",
+ "created": "2026-12-05T18:30:42.165Z",
  "data": {
   "lc:find-a-peak-element-ii": {
    "elapsed": 2.824,
@@ -60,6 +60,33 @@
     }
    ],
    "title": "Find a Peak Element II"
+  },
+  "lc:first-matching-character-from-both-ends": {
+   "elapsed": 380.881,
+   "keyPoints": "",
+   "lcStatus": "todo",
+   "meta": {
+    "difficulty": "Easy",
+    "id": "3884",
+    "paid": false,
+    "title": "First Matching Character From Both Ends",
+    "topics": [
+     {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+     },
+     {
+      "name": "String",
+      "slug": "string"
+     }
+    ]
+   },
+   "notes": "",
+   "revision": null,
+   "runningSince": null,
+   "slug": "first-matching-character-from-both-ends",
+   "solved": null,
+   "title": "First Matching Character From Both Ends"
   },
   "lc:guess-number-higher-or-lower": {
    "elapsed": 84927.483,
@@ -184,7 +211,7 @@
    "title": "Maximum Number of Items From Sale II"
   },
   "lc:remove-outermost-parentheses": {
-   "elapsed": 2139.117,
+   "elapsed": 224.278,
    "keyPoints": "",
    "lcStatus": "signedOut",
    "meta": {
@@ -209,7 +236,7 @@
    },
    "notes": "",
    "revision": null,
-   "runningSince": 1796408563609,
+   "runningSince": null,
    "slug": "remove-outermost-parentheses",
    "solved": null,
    "title": "Remove Outermost Parentheses"
@@ -284,7 +311,61 @@
    ],
    "title": "Two Sum"
   },
+  "lc:valid-parentheses": {
+   "elapsed": 387.097,
+   "keyPoints": "",
+   "lcStatus": "ac",
+   "meta": {
+    "difficulty": "Easy",
+    "id": "20",
+    "paid": false,
+    "title": "Valid Parentheses",
+    "topics": [
+     {
+      "name": "String",
+      "slug": "string"
+     },
+     {
+      "name": "Stack",
+      "slug": "stack"
+     },
+     {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+     }
+    ]
+   },
+   "notes": "esme , जिसमें last opening bracket है, वही first closing bracket होना चाहिए। The rule is: we are following the stack. First, store all opening brackets in the stack. When a closing bracket appears, compare it with the opening bracket. If it is true, then return true; otherwise, false. ",
+   "revision": {
+    "next": "2026-12-06",
+    "step": 0
+   },
+   "runningSince": null,
+   "saved": {
+    "date": "2026-12-05",
+    "submission": "2209568408",
+    "where": [
+     "Pushed to GitHub: Vishwajeet0101/LeetSolution/0020-valid-parentheses (added)"
+    ]
+   },
+   "slug": "valid-parentheses",
+   "solved": {
+    "date": "2026-12-05",
+    "seconds": 387
+   },
+   "submissions": [
+    {
+     "date": "2026-12-05",
+     "id": "2209568408",
+     "lang": "cpp",
+     "runtime": "0 ms"
+    }
+   ],
+   "title": "Valid Parentheses"
+  },
   "lcIndex": [
+   "valid-parentheses",
+   "first-matching-character-from-both-ends",
    "two-sum",
    "smallest-string-with-swaps",
    "guess-number-higher-or-lower",
@@ -296,7 +377,8 @@
   "lcSolvedDays": {
    "2026-02-28": 1,
    "2026-11-28": 1,
-   "2026-11-29": 1
+   "2026-11-29": 1,
+   "2026-12-05": 1
   }
  }
 }
