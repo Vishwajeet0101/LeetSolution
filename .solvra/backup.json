@@ -1,7 +1,7 @@
 {
  "app": "Solvra",
  "version": "1.6.7",
- "created": "2026-12-05T18:30:42.165Z",
+ "created": "2026-12-23T09:30:20.280Z",
  "data": {
   "lc:find-a-peak-element-ii": {
    "elapsed": 2.824,
@@ -245,6 +245,42 @@
    "elapsed": 1.059,
    "keyPoints": "",
    "lcStatus": "todo",
+   "meta": {
+    "difficulty": "Medium",
+    "id": "1202",
+    "paid": false,
+    "title": "Smallest String With Swaps",
+    "topics": [
+     {
+      "name": "Array",
+      "slug": "array"
+     },
+     {
+      "name": "Hash Table",
+      "slug": "hash-table"
+     },
+     {
+      "name": "String",
+      "slug": "string"
+     },
+     {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+     },
+     {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+     },
+     {
+      "name": "Union-Find",
+      "slug": "union-find"
+     },
+     {
+      "name": "Sorting",
+      "slug": "sorting"
+     }
+    ]
+   },
    "notes": "",
    "revision": null,
    "runningSince": null,
